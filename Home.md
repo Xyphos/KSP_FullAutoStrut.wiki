@@ -3,7 +3,7 @@ Full AutoStrut for KSP will automatically set a part's autostrut and/or rigid at
 NOTE: Full AutoStrut requires the game option, "Advanced Tweakables" to be enabled and will offer you a button to enable them if they aren't.
 
 # How to Use:
-By default, 'Automatic' mode is used, and in most cases, no additional interaction with Full AutoStrut is required, it'll work as long as the option, 'Enable FAS' is checked.
+By default, '__Automatic__' mode is used, and in most cases, no additional interaction with Full AutoStrut is required, it'll work as long as the option, '__Enable FAS__' is enabled.
 
 ***Enable FAS*** will enable/disable Full AutoStrut; only useful if you want to temporarily turn off this mod without having to uninstall it.
 
