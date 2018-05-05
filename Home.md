@@ -7,7 +7,8 @@ By default, '__Automatic__' mode is used, and in most cases, no additional inter
 
 ***Enable FAS*** will enable/disable Full AutoStrut; only useful if you want to temporarily turn off this mod without having to uninstall it.
 
-***Use Rigid Attachment*** - if enabled, all parts placed will have their rigid attachment set.  
+***Use Rigid Attachment*** - if enabled, all parts placed will have their rigid attachment set.
+
 ***Off*** - all parts placed will have their AutoStrut mode set to '__Off__'.  
 ***Root***  -  all parts placed will have their AutoStrut mode set to '__Root__'.  
 ***Grandparent*** - all parts placed will have their AutoStrut mode set to '__Grandparent__'
